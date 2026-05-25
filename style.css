@@ -1,0 +1,84 @@
+/* Fundo escuro com um toque sutil de vermelho ao fundo */
+body {
+    background-color: #1a0505; 
+    color: #fce4e4; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Cabeçalho com degradê vermelho bem vivo e colorido */
+header {
+    background: linear-gradient(135deg, #8b0000, #d32f2f); 
+    color: #ffffff;
+    padding: 3rem 1rem;
+    text-align: center;
+    border-bottom: 5px solid #ff9800; /* Linha laranja de destaque */
+    box-shadow: 0 4px 15px rgba(211, 47, 47, 0.5);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+header p {
+    font-size: 1.2rem;
+    color: #ffccbc;
+}
+
+/* Organização dos blocos na tela */
+main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 3rem 2rem;
+}
+
+/* Caixa/Cartão de conteúdo com fundo escuro */
+.card {
+    background-color: #2b0a0a; 
+    border-radius: 10px;
+    padding: 2rem;
+    max-width: 450px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Detalhe da Produção: Borda avermelhada/alaranjada */
+.card-producao {
+    border-left: 6px solid #ff5722;
+    box-shadow: 0 4px 10px rgba(255, 87, 34, 0.2);
+}
+
+.card-producao h2 {
+    color: #ff8a65;
+    margin-top: 0;
+}
+
+/* Detalhe do Meio Ambiente: Borda verde para dar o contraste sustentável */
+.card-ambiente {
+    border-left: 6px solid #4caf50;
+    box-shadow: 0 4px 10px rgba(76, 175, 80, 0.2);
+}
+
+.card-ambiente h2 {
+    color: #81c784;
+    margin-top: 0;
+}
+
+/* Rodapé escuro */
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #0a0000;
+    color: #ff8a65;
+    border-top: 1px solid #3e1212;
+}
